@@ -1,0 +1,5 @@
+# Install the original SPOT requirements first.
+-r requirements.txt
+
+# Cox proportional-hazards scoring used by Survival-SPOT.
+lifelines==0.30.0
